@@ -103,8 +103,19 @@
       <!-- ========================= hero-5 start ========================= -->
       <div class="hero-section hero-style-5 img-bg" style="background-image: url('assets/img/hero/hero-5/hero-bg.svg')">
         <div class="container">
-          <div class="row" style="margin-top: -90px;">
-            <div class="col-lg-6">
+          <div class="row custom-margin">
+            <style>
+.custom-margin {
+  margin-top: -90px;
+}
+
+@media (max-width: 768px) {
+  .custom-margin {
+    margin-top: -20px;
+  }
+}
+            </style>
+			  <div class="col-lg-6">
               <div class="hero-content-wrapper">
                 <h2 class="mb-30 wow fadeInUp" data-wow-delay=".2s">Innovative Tech Solutions for Education</h2>
                 <p class="mb-30 wow fadeInUp" data-wow-delay=".4s">We build powerful web applications, mobile apps, and embedded systems tailored for schools and universities. Transform your educational institution with cutting-edge technology.</p>
